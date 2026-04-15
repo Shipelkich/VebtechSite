@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MOSTREAM</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,500&family=Merriweather:wght@300;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,600&family=Merriweather:wght@300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="baner baner1 baner2 baner3 baner4">
+<header class="header">
+    <div class="media">
+    <p class="Logo">MOSTREAM</p>
+    <button class="header-burger"><img class="header-burger__img" src="img/burger.svg"></button>
+    </div>
+    <nav class="nav">
+        <ul class="nav-list">
+            <li class="nav-list-item"><a class="nav-list-item__link" href="index.html">HOME</a></li>
+            <li class="nav-list-item"><a class="nav-list-item__link">LIVE</a></li>
+            <li class="nav-list-item"><a class="nav-list-item__link">TV SHOW</a></li>
+            <li class="nav-list-item"><a class="nav-list-item__link">MOVIES</a></li>
+            <li class="nav-list-item"><a class="nav-list-item__link">MORE</a></li>
+        </ul>
+    </nav>
+    <div class="buttons">
+        <div  class="buttons-svg"><a><img class="buttons-svg__img" onclick="document.location='search.html'" src="img/search-normal.svg" alt="img"></a></div>
+        <div class="buttons1">
+        <button class="buttons1__btn1 button1" onclick="document.location='Subscription.html'">Subscribe</button>
+        <button class="buttons1__btn2 button2" onclick="document.location='login.html'">Sign in</button>
+        </div>
+    </div>
+</header>
+    <section class="section1">
+        <p class="section1__title">The Celestial Cipher: Unlocking the Universe’s Secrets</p>
+        <p class="section1__text">Set amidst distant planets and cosmic wonders, a team of explorers decodes an ancient cipher, facing perilous challenges as they seek the answers to the universe’s mysteries.</p>
+        <div class="section1-buttons">
+            <button class="section1-buttons__btn1 button1">Watch Trailer <img class="section1-buttons__btn1__img" src="img/play-circle.svg"></button>
+            <button class="section1-buttons__btn2 button2" onclick="document.location='detailInfo.html'">More Info</button>
+        </div>
+        <div class="section1-trend">
+            <p class="section1-trend__title">Explore Our Wide Range of Movie Categorise and Genres</p>
+            <div class="section1-trend-slider">
+                <div class="section1-trend-slider-card1">
+                <p class="section1-trend-slider-card1__text">Quantum Mirage</p>
+                </div>
+                <div class="section1-trend-slider-card2">
+                    <p class="section1-trend-slider-card2__text">Crimson Serendipity</p>
+                </div>
+                <div class="section1-trend-slider-card3">
+                    <p class="section1-trend-slider-card3__text">The Celestial Chiper</p>
+                </div>
+                <div class="section1-trend-slider-card4">
+                    <p class="section1-trend-slider-card4__text">Solaris Synchrony</p>
+                </div>
+                <div class="section1-trend-slider-card5">
+                    <p class="section1-trend-slider-card5__text">Ephemeraal Echoes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    </div>
+<main class="main">
+<section class="section2">
+    <p class="section2__title">Explore Our Wide Range of Movie Categorise and Genres</p>
+    <div class="section2-catalog">
+        <button onclick="filterCards('all')" class="section2-catalog__btn">All</button>
+        <button onclick="filterCards('action')" class="section2-catalog__btn">Action</button>
+        <button onclick="filterCards('drama')" class="section2-catalog__btn">Drama</button>
+        <button onclick="filterCards('comedy')" class="section2-catalog__btn">Comedy</button>
+        <button onclick="filterCards('sci-fi')" class="section2-catalog__btn">Sci-Fi</button>
+        <button onclick="filterCards('horror')" class="section2-catalog__btn">Horror</button>
+        <button onclick="filterCards('romance')" class="section2-catalog__btn">Romance</button>
+        <button onclick="filterCards('musical')" class="section2-catalog__btn">MUSICAL</button>
+    </div>
+    <div class="section2-listcatalog">
+        <div data-category="drama , action" class="section2-listcatalog-card lscard">
+            <p class="section2-listcatalog-card__title">The Celestial Chiper</p>
+            <p class="section2-listcatalog-card__text">In a realm where constellations hold the secrets of the universe, a group of unlikely heroes embarks on an epic quest to decipher the Celestial Cipher</p>
+        </div>
+        <div data-category="drama , action , comedy , sci-fi" class="section2-listcatalog-card2 lscard">
+            <p class="section2-listcatalog-card__title">Quantum Mirage</p>
+            <p class="section2-listcatalog-card__text">A brilliant physicist stumbles upon a groundbreaking discovery that challenges the very fabric of reality. As the boundaries between parallel universes blur, a mysterious force begins to unravel the threads of existence. Our protagonist, Dr. Olivia Reed, must navigate through a labyrinth of shifting dimensions and quantum anomalies to unravel the secrets hidden within the enigmatic</p>
+        </div>
+        <div data-category="drama , action , comedy , sci-fi , horror , romance" class="section2-listcatalog-card3 lscard">
+            <p class="section2-listcatalog-card__title">Ephemeraal Echoes</p>
+            <p class="section2-listcatalog-card__text">In a world where memories are fleeting and time is a delicate illusion, a group of individuals discovers a mysterious artifact that allows them to manipulate the echoes of their own past. As they delve into the enigmatic realm of "Ephemeral Echoes," they must confront the consequences of rewriting history and grapple with the existential questions it unveils.</p>
+        </div>
+        <div data-category="musical" class="section2-listcatalog-card4 lscard">
+            <p class="section2-listcatalog-card__title">The Celestial Chiper</p>
+            <p class="section2-listcatalog-card__text">Years before he would become the tyrannical President of Panem, 18-years-old Coriolanus Snow is the last hope for his fading lineage, a once-proud family that has fallen from grace in a post-war Capitol.</p>
+        </div>
+    </div>
+</section>
+<section class="section3">
+    <div class="section3-container1">
+        <img class="section3-container1__img" src="img/section3.png" alt="img">
+    </div>
+    <div class="section3-container2">
+        <p class="section3-container2__title">Exclusive Premieres</p>
+        <p class="section3-container2__subtitle">Be the first to witness the extraordinary with our Exclusive Premieres. From Hollywood blockbusters to independent gems, catch the latest releases before they hit other platforms.</p>
+    </div>
+</section>
+<section class="section4">
+    <div class="section4-container1">
+        <p class="section4-container1__title">Download and Play</p>
+        <p class="section4-container1__subtitle">No Wi-Fi? No problem! Download your go-to movies and watch them offline. Whether you're on a plane, in a remote cabin, or just lounging in your backyard, our Download and Play feature lets you take your favorite films with you, anytime, anywhere.</p>
+    </div>
+    <div class="section4-container2">
+        <img class="section3-container1__img" src="img/section4.png" alt="img">
+    </div>
+</section>
+<section class="section5">
+    <div class="section5-texts">
+        <p class="section5-texts__title">Frequently Asked Question</p>
+        <p class="section5-texts__subtitle">Check out our Frequently Asked Questions section for everything you need to know about your movie streaming experience.</p>
+    </div>
+    <div class="section5-list">
+        <div class="section5-list-item">
+            <div class="section5-list-item-texts">
+                <p class="section5-list-item-texts__title">What is Mostream?</p>
+                <p class="section5-list-item-texts__text">Mostream is not just a platform; it's your VIP pass to a universe of captivating content that transcends the ordinary. Say goodbye to the mundane and embrace the extraordinary.</p>
+            </div>
+            <img class="section5-list-item__img" src="img/add-circle.svg" alt="img">
+        </div>
+        <div class="section5-list-item">
+            <div class="section5-list-item-texts">
+                <p class="section5-list-item-texts__title">What Devices are Compatible?</p>
+                <p class="section5-list-item-texts__text">Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries, and more on thousands of internet-connected devices.You can watch as much as you want, whenever you want without a single commercial – all for one low monthly price. There's always something new to discover and new TV shows and movies are added every week!</p>
+            </div>
+            <img class="section5-list-item__img" src="img/add-circle.svg" alt="img">
+        </div>
+        <div class="section5-list-item">
+            <div class="section5-list-item-texts">
+                <p class="section5-list-item-texts__title">Can I Download Movies for Offline Viewing</p>
+                <p class="section5-list-item-texts__text">Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries, and more on thousands of internet-connected devices.You can watch as much as you want, whenever you want without a single commercial – all for one low monthly price. There's always something new to discover and new TV shows and movies are added every week!</p>
+            </div>
+            <img class="section5-list-item__img" src="img/add-circle.svg" alt="img">
+        </div>
+        <div class="section5-list-item">
+            <div class="section5-list-item-texts">
+                <p class="section5-list-item-texts__title">What Genres Do Your Offer?</p>
+                <p class="section5-list-item-texts__text">Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries, and more on thousands of internet-connected devices.You can watch as much as you want, whenever you want without a single commercial – all for one low monthly price. There's always something new to discover and new TV shows and movies are added every week!</p>
+            </div>
+            <img class="section5-list-item__img" src="img/add-circle.svg" alt="img">
+        </div>
+        <div class="section5-list-item">
+            <div class="section5-list-item-texts">
+                <p class="section5-list-item-texts__title">How Does Billing Work?</p>
+                <p class="section5-list-item-texts__text">Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries, and more on thousands of internet-connected devices.You can watch as much as you want, whenever you want without a single commercial – all for one low monthly price. There's always something new to discover and new TV shows and movies are added every week!</p>
+            </div>
+            <img class="section5-list-item__img" src="img/add-circle.svg" alt="img">
+        </div>
+        <div class="section5-list-item">
+            <div class="section5-list-item-texts">
+                <p class="section5-list-item-texts__title">What Devices are Compatible?</p>
+                <p class="section5-list-item-texts__text">Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries, and more on thousands of internet-connected devices.You can watch as much as you want, whenever you want without a single commercial – all for one low monthly price. There's always something new to discover and new TV shows and movies are added every week!</p>
+            </div>
+            <img class="section5-list-item__img" src="img/add-circle.svg" alt="img">
+        </div>
+        <div class="section5-list-item">
+            <div class="section5-list-item-texts">
+                <p class="section5-list-item-texts__title">What Devices are Compatible?</p>
+                <p class="section5-list-item-texts__text">Netflix is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries, and more on thousands of internet-connected devices.You can watch as much as you want, whenever you want without a single commercial – all for one low monthly price. There's always something new to discover and new TV shows and movies are added every week!</p>
+            </div>
+            <img class="section5-list-item__img" src="img/add-circle.svg" alt="img">
+        </div>
+    </div>
+</section>
+<section class="section6">
+    <p class="section6__title">Unlock Your Cinematic Experience!
+        Ready to Dive Into Movie Magic</p>
+    <p class="section6__text">Embark on a journey beyond the ordinary and unlock the door to a world where every frame tells a story and every scene is a masterpiece.</p>
+    <div class="section6-inputs">
+        <input class="section6-inputs__input" type="email" placeholder="Input email">
+        <button class="section6-inputs__btn button1" onclick="document.location='register.html'">Subscribe</button>
+    </div>
+</section>
+</main>
+<footer class="footer">
+    <div class="footer-block">
+        <div class="footer-block-container1">
+            <div class="footer-block-container1-texts">
+                <p class="Logo">MOSTREAM</p>
+                <p class="footer-block-container1-texts__text">where every frame tells a story, and every click opens the door to a world of limitless entertainment. Immerse yourself in a universe of unparalleled movie.</p>
+            </div>
+        </div>
+        <div class="footer-block-container2">
+            <ul class="footer-block-container2-list">
+                <li class="footer-block-container2-list-item"><a class="footer-block-container2-list-item__link" href="index.html">Home</a></li>
+                <li class="footer-block-container2-list-item"><a class="footer-block-container2-list-item__link">Movies</a></li>
+                <li class="footer-block-container2-list-item"><a class="footer-block-container2-list-item__link">Tv Shows</a></li>
+                <li class="footer-block-container2-list-item"><a class="footer-block-container2-list-item__link">Reedem</a></li>
+            </ul>
+            <ul class="footer-block-container2-list">
+                <li class="footer-block-container2-list-item"><a class="footer-block-container2-list-item__link">About</a></li>
+                <li class="footer-block-container2-list-item"><a class="footer-block-container2-list-item__link">Career</a></li>
+                <li class="footer-block-container2-list-item"><a class="footer-block-container2-list-item__link">Investors</a></li>
+                <li class="footer-block-container2-list-item"><a class="footer-block-container2-list-item__link">Contact Us</a></li>
+            </ul>
+            <ul class="footer-block-container2-list">
+                <li class="footer-block-container2-list-item"><a class="footer-block-container2-list-item__link">FAQ</a></li>
+                <li class="footer-block-container2-list-item"><a class="footer-block-container2-list-item__link">Help Center</a></li>
+                <li class="footer-block-container2-list-item"><a class="footer-block-container2-list-item__link">Media Center</a></li>
+                <li class="footer-block-container2-list-item"><a class="footer-block-container2-list-item__link">Cookie Preferences</a></li>
+            </ul>
+            <div class="footer-block-container2-text2">
+                <p class="footer-block-container2-text2__title">Stay up to date</p>
+                <div class="footer-block-container2-text2-image">
+                    <a href="https://www.facebook.com/?locale=uk_UA"><img class="footer-block-container2-text2-image__img" src="img/fac.svg" alt="img"></a>
+                    <a href="https://www.instagram.com/accounts/login/"><img class="footer-block-container2-text2-image__img" src="img/inst.svg" alt="img"></a>
+                    <a href="https://www.tiktok.com/uk-UA/"><img  class="footer-block-container2-text2-image__img" src="img/tic.svg" alt="img"></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer-under">
+        <p class="footer-under__text">© 2026 Mostream all rights reserved</p>
+        <div class="footer-under-under2">
+            <p class="footer-under-under2__text">Terms and condition</p>
+            <img class="footer-under-under2__img" src="img/Ellipse%201.svg">
+            <p class="footer-under-under2__text">Privacy Policy</p>
+        </div>
+    </div>
+</footer>
+<script src="js/main.js"></script>
+<script src="js/burger.js"></script>
+</body>
+</html>
